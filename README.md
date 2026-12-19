@@ -26,3 +26,9 @@ También puedes crear `database/database.sqlite` y definir `DB_CONNECTION=sqlite
 Ejecuta `php artisan test`. Las pruebas utilizan SQLite en memoria según `phpunit.xml`.
 
 Los productos incluidos son ficticios. El proyecto está pensado como demostración local.
+
+## Demo en GitHub Pages
+
+https://osmaick.github.io/stock-control/
+
+La demo se ejecuta en el navegador. Los cambios se guardan localmente en ese navegador. El código del servidor se ejecuta siguiendo las instrucciones anteriores.

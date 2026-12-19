@@ -3,22 +3,23 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>StockControl · Gestión de inventario</title>
+    <title>StockControl · OsMaick Solutions</title>
+    <link rel="icon" type="image/svg+xml" href="{{ asset('images/osmaick-logo.svg') }}">
     <link rel="stylesheet" href="{{ asset('css/inventory.css') }}">
 </head>
 <body>
 <header class="topbar">
     <div class="shell top-inner">
         <a class="brand" href="{{ route('inventory') }}">
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M4 10 16 4l12 6v13l-12 6-12-6V10Zm0 0 12 6 12-6M16 16v13M10 7l12 6v5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
-            <span><strong>StockControl</strong><small>Gestión de inventario</small></span>
+            <img class="osmaick-logo" src="{{ asset('images/osmaick-logo.svg') }}" alt="">
+            <span class="osmaick-wordmark"><strong>OsMaick</strong><small>Solutions</small></span>
         </a>
-        <span class="edition">Portafolio · Laravel</span>
+        <span class="edition">StockControl · Laravel</span>
     </div>
 </header>
 <main class="shell">
     <section class="hero">
-        <div><span class="eyebrow">Panel de operaciones</span><h1>Inventario</h1><p>Consulta productos, controla existencias y registra movimientos.</p></div>
+        <div><span class="eyebrow">StockControl · Panel de operaciones</span><h1>Inventario</h1><p>Consulta productos, controla existencias y registra movimientos.</p></div>
         <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 140 100" fill="none"><path d="m20 38 31-15 31 15-31 16-31-16Zm0 0v29l31 16 31-16V38M51 54v29M36 30l31 16v12M72 20l22-11 25 12-25 13-22-14Zm22 14v23l25-13V21M72 20v12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
     </section>
     @if(session('success')) <p class="notice success" role="status">{{ session('success') }}</p> @endif
